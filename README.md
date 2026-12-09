@@ -1,8 +1,8 @@
 # MsgDrive
 
-[正體中文](#正體中文) | [English](#english)
+[繁體中文](#繁體中文) | [English](#english)
 
-## 正體中文
+## 繁體中文
 
 此 repo 只放 MsgDrive 建置後的網頁檔;原始碼不公開。
 
